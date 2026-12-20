@@ -1,0 +1,33 @@
+# --- Python virtual environments ---
+.venv/
+.venv_model/
+**/.venv/
+env/
+
+# --- Python caches / build ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- OS / editor cruft ---
+.DS_Store
+*~
+\#*\#
+.\#*
+*.swp
+
+# --- old backup copies ---
+*.OLD_*/
+
+# --- personal project notes (kept local, not published) ---
+Notes_on_AI_agents_project.txt
+Notes_on_AI_agents_project.txt~
+
+# --- generated synthetic datasets (reproducible via the simulators) ---
+# Regenerate with:  python simulate.py  /  python simulate_with_model.py
+cc_fraud_sim/output/
+cc_fraud_sim_02/output/
+
+# Keep trained model artifacts (fraud_model*/artifacts/*.joblib) tracked.

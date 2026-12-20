@@ -1,0 +1,77 @@
+{
+  "operating_point": {
+    "target_fpr": 0.02
+  },
+  "test": {
+    "m1_only": {
+      "tpr": 0.9467455621301775,
+      "fpr": 0.019073807341451705
+    },
+    "m2_only": {
+      "tpr": 0.9349112426035503,
+      "fpr": 0.020819693596962157
+    },
+    "combined": {
+      "tpr": 0.9467455621301775,
+      "fpr": 0.020776046440574396
+    },
+    "combined_plus_rules": {
+      "tpr": 0.9467455621301775,
+      "fpr": 0.020776046440574396
+    }
+  },
+  "combiner": {
+    "method": "convex",
+    "alpha": 0.3
+  },
+  "active_rules": [
+    "card_testing"
+  ],
+  "per_fraud_type_test": {
+    "account_takeover": {
+      "n": 30,
+      "recall_m1": 1.0,
+      "recall_combined_rules": 1.0
+    },
+    "card_testing": {
+      "n": 77,
+      "recall_m1": 1.0,
+      "recall_combined_rules": 1.0
+    },
+    "card_testing_cashout": {
+      "n": 4,
+      "recall_m1": 1.0,
+      "recall_combined_rules": 1.0
+    },
+    "cnp_high_value": {
+      "n": 18,
+      "recall_m1": 1.0,
+      "recall_combined_rules": 1.0
+    },
+    "geo_anomaly": {
+      "n": 10,
+      "recall_m1": 0.6,
+      "recall_combined_rules": 0.6
+    },
+    "stolen_card_spree": {
+      "n": 30,
+      "recall_m1": 0.8333333333333334,
+      "recall_combined_rules": 0.8333333333333334
+    }
+  },
+  "split_cutoffs": {
+    "train_end": "2026-03-14 10:36:18.600000",
+    "valid_end": "2026-04-07 08:40:22.800000"
+  },
+  "n": {
+    "train": 69238,
+    "valid": 23079,
+    "test": 23080
+  },
+  "labels": {
+    "true_fraud_rate": 0.008752393909720357,
+    "chargeback_rate": 0.004107559121987573,
+    "m2_pseudo_positives_train": 689,
+    "m2_chargeback_positives_train": 360
+  }
+}

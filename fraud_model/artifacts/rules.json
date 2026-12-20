@@ -1,0 +1,15 @@
+{
+  "target_fpr": 0.02,
+  "model_threshold": 0.4563677937005513,
+  "active_rules": [
+    "card_testing"
+  ],
+  "rule_definitions": {
+    "card_testing": "small_amount==1 AND n_txn_1h>=2",
+    "geo_impossible": "implied_speed_kmh>900",
+    "ato_recent_change": "susp_change_recent==1 AND amount>100",
+    "cnp_high_value": "entry_mode=='ecommerce' AND amount>1500 AND merchant_risk>0.45",
+    "far_from_home": "distance_from_home_km>4000 AND amount>150"
+  },
+  "decision": "reject if (any active rule fires) OR (model_score >= model_threshold)"
+}

@@ -1,0 +1,31 @@
+{
+  "features": [
+    "log_amount",
+    "amount",
+    "amount_z",
+    "small_amount",
+    "gap_sec_log",
+    "n_txn_1h",
+    "n_txn_24h",
+    "amt_sum_1h",
+    "amt_sum_24h",
+    "distance_from_home_km",
+    "implied_speed_kmh",
+    "is_international",
+    "merchant_risk",
+    "hour",
+    "dow",
+    "is_night",
+    "new_merchant",
+    "account_txn_index",
+    "susp_change_recent",
+    "channel",
+    "entry_mode",
+    "merchant_category"
+  ],
+  "categorical": [
+    "channel",
+    "entry_mode",
+    "merchant_category"
+  ]
+}
